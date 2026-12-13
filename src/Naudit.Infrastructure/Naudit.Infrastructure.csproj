@@ -25,7 +25,7 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.9" />
-    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.16" />
     <!-- Transitive-Bump: EF Sqlite 10.0.9 zieht SQLitePCLRaw 2.1.11, dessen native Lib
          GHSA-2m69-gcr7-jv3q (HIGH) hat; die 2.1.x-Linie ist ungepatcht. Die GESAMTE Chain auf
          3.x heben (bundle zieht core/provider/config + SourceGear.sqlite3 konsistent nach) —
